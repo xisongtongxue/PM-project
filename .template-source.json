@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "source_repository": "ahairsoft/aisoft-l3",
+  "source_branch": "main",
+  "policy_revision": 10,
+  "rule_paths": [
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "docs/DEVELOPMENT.md",
+    "docs/HANDOFF.md",
+    "docs/adr/TEMPLATE.md",
+    ".github/ISSUE_TEMPLATE/task.yml",
+    ".github/pull_request_template.md",
+    ".gitmessage",
+    "tooling/check_repo.py",
+    "docs/l3/README.md",
+    ".agents/skills/aisoft-l3-workpack/SKILL.md",
+    ".agents/skills/aisoft-l3-workpack/agents/openai.yaml",
+    "tooling/finish_task.py",
+    "tests/test_finish_task.py",
+    ".github/workflows/quality.yml",
+    "tooling/branch_policy.py",
+    "tests/test_branch_policy.py",
+    "tooling/check_template_updates.py",
+    ".agents/skills/aisoft-l3-workpack/scripts/detect_project.py",
+    "tests/test_l3_intake.py",
+    ".agents/skills/aisoft-l3-workpack/references/review.md",
+    ".agents/skills/aisoft-l3-workpack/scripts/review_gate.py",
+    "tests/test_review_gate.py"
+  ],
+  "check_command": "python tooling/check_template_updates.py"
+}

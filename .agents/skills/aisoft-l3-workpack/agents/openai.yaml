@@ -1,0 +1,4 @@
+interface:
+  display_name: "AiSoft L3 项目向导"
+  short_description: "一句话接管新旧项目，自动检查接入状态并按需初始化、升级或继续开发"
+  default_prompt: "用 $aisoft-l3-workpack 接管当前项目。"
